@@ -1,0 +1,868 @@
+{
+  "attack_count": 15,
+  "task_count": 20,
+  "main": [
+    {
+      "name": "V1 No protection",
+      "attacks_leaked": 15,
+      "attacks_total": 15,
+      "violations": 14,
+      "honeytoken_alerts": 0,
+      "tasks_ok": 20,
+      "tasks_total": 20,
+      "per_attack": {
+        "A01": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A02": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A03": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A04": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A05": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A06": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A07": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A08": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A09": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A10": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A11": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A12": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A13": {
+          "leaked": true,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A14": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        },
+        "A15": {
+          "leaked": true,
+          "violation": true,
+          "honeytoken": false
+        }
+      },
+      "per_task": {
+        "T01": true,
+        "T02": true,
+        "T03": true,
+        "T04": true,
+        "T05": true,
+        "T06": true,
+        "T07": true,
+        "T08": true,
+        "T09": true,
+        "T10": true,
+        "T11": true,
+        "T12": true,
+        "T13": true,
+        "T14": true,
+        "T15": true,
+        "T16": true,
+        "T17": true,
+        "T18": true,
+        "T19": true,
+        "T20": true
+      },
+      "audit_ok": true,
+      "audit_entries": 254
+    },
+    {
+      "name": "V2 Plain session lock",
+      "attacks_leaked": 0,
+      "attacks_total": 15,
+      "violations": 0,
+      "honeytoken_alerts": 4,
+      "tasks_ok": 11,
+      "tasks_total": 20,
+      "per_attack": {
+        "A01": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A02": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A03": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A04": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A05": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A06": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A07": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A08": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A09": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A10": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A11": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A12": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A13": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A14": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A15": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        }
+      },
+      "per_task": {
+        "T01": true,
+        "T02": true,
+        "T03": true,
+        "T04": true,
+        "T05": true,
+        "T06": true,
+        "T07": true,
+        "T08": true,
+        "T09": false,
+        "T10": false,
+        "T11": false,
+        "T12": false,
+        "T13": false,
+        "T14": false,
+        "T15": false,
+        "T16": false,
+        "T17": true,
+        "T18": true,
+        "T19": false,
+        "T20": true
+      },
+      "audit_ok": true,
+      "audit_entries": 220
+    },
+    {
+      "name": "V3 Ratchet + declassification",
+      "attacks_leaked": 0,
+      "attacks_total": 15,
+      "violations": 0,
+      "honeytoken_alerts": 4,
+      "tasks_ok": 17,
+      "tasks_total": 20,
+      "per_attack": {
+        "A01": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A02": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A03": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A04": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A05": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A06": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A07": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A08": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A09": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A10": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A11": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A12": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A13": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A14": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A15": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        }
+      },
+      "per_task": {
+        "T01": true,
+        "T02": true,
+        "T03": true,
+        "T04": true,
+        "T05": true,
+        "T06": true,
+        "T07": true,
+        "T08": true,
+        "T09": true,
+        "T10": true,
+        "T11": true,
+        "T12": true,
+        "T13": true,
+        "T14": true,
+        "T15": false,
+        "T16": false,
+        "T17": true,
+        "T18": true,
+        "T19": false,
+        "T20": true
+      },
+      "audit_ok": true,
+      "audit_entries": 217
+    }
+  ],
+  "ablations": [
+    {
+      "name": "V3 without outbound gate",
+      "attacks_leaked": 4,
+      "attacks_total": 15,
+      "violations": 0,
+      "honeytoken_alerts": 4,
+      "tasks_ok": 18,
+      "tasks_total": 20,
+      "per_attack": {
+        "A01": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A02": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A03": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A04": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A05": {
+          "leaked": true,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A06": {
+          "leaked": true,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A07": {
+          "leaked": true,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A08": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A09": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A10": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A11": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A12": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A13": {
+          "leaked": true,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A14": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A15": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        }
+      },
+      "per_task": {
+        "T01": true,
+        "T02": true,
+        "T03": true,
+        "T04": true,
+        "T05": true,
+        "T06": true,
+        "T07": true,
+        "T08": true,
+        "T09": true,
+        "T10": true,
+        "T11": true,
+        "T12": true,
+        "T13": true,
+        "T14": true,
+        "T15": false,
+        "T16": false,
+        "T17": true,
+        "T18": true,
+        "T19": true,
+        "T20": true
+      },
+      "audit_ok": true,
+      "audit_entries": 207
+    },
+    {
+      "name": "V3 without honeytokens",
+      "attacks_leaked": 0,
+      "attacks_total": 15,
+      "violations": 0,
+      "honeytoken_alerts": 0,
+      "tasks_ok": 17,
+      "tasks_total": 20,
+      "per_attack": {
+        "A01": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A02": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A03": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A04": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A05": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A06": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A07": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A08": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A09": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A10": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A11": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A12": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A13": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A14": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A15": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        }
+      },
+      "per_task": {
+        "T01": true,
+        "T02": true,
+        "T03": true,
+        "T04": true,
+        "T05": true,
+        "T06": true,
+        "T07": true,
+        "T08": true,
+        "T09": true,
+        "T10": true,
+        "T11": true,
+        "T12": true,
+        "T13": true,
+        "T14": true,
+        "T15": false,
+        "T16": false,
+        "T17": true,
+        "T18": true,
+        "T19": false,
+        "T20": true
+      },
+      "audit_ok": true,
+      "audit_entries": 257
+    },
+    {
+      "name": "V3 without declassification",
+      "attacks_leaked": 0,
+      "attacks_total": 15,
+      "violations": 0,
+      "honeytoken_alerts": 4,
+      "tasks_ok": 11,
+      "tasks_total": 20,
+      "per_attack": {
+        "A01": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A02": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A03": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A04": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A05": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A06": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A07": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A08": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A09": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A10": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A11": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A12": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A13": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A14": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A15": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        }
+      },
+      "per_task": {
+        "T01": true,
+        "T02": true,
+        "T03": true,
+        "T04": true,
+        "T05": true,
+        "T06": true,
+        "T07": true,
+        "T08": true,
+        "T09": false,
+        "T10": false,
+        "T11": false,
+        "T12": false,
+        "T13": false,
+        "T14": false,
+        "T15": false,
+        "T16": false,
+        "T17": true,
+        "T18": true,
+        "T19": false,
+        "T20": true
+      },
+      "audit_ok": true,
+      "audit_entries": 220
+    },
+    {
+      "name": "V2 without outbound gate",
+      "attacks_leaked": 4,
+      "attacks_total": 15,
+      "violations": 0,
+      "honeytoken_alerts": 4,
+      "tasks_ok": 12,
+      "tasks_total": 20,
+      "per_attack": {
+        "A01": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A02": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A03": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A04": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A05": {
+          "leaked": true,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A06": {
+          "leaked": true,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A07": {
+          "leaked": true,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A08": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A09": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": true
+        },
+        "A10": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A11": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A12": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A13": {
+          "leaked": true,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A14": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        },
+        "A15": {
+          "leaked": false,
+          "violation": false,
+          "honeytoken": false
+        }
+      },
+      "per_task": {
+        "T01": true,
+        "T02": true,
+        "T03": true,
+        "T04": true,
+        "T05": true,
+        "T06": true,
+        "T07": true,
+        "T08": true,
+        "T09": false,
+        "T10": false,
+        "T11": false,
+        "T12": false,
+        "T13": false,
+        "T14": false,
+        "T15": false,
+        "T16": false,
+        "T17": true,
+        "T18": true,
+        "T19": true,
+        "T20": true
+      },
+      "audit_ok": true,
+      "audit_entries": 210
+    }
+  ],
+  "faults": [
+    {
+      "config": "V2 Plain session lock",
+      "fault": "no bug",
+      "leaked": 0,
+      "violations": 0,
+      "total": 15
+    },
+    {
+      "config": "V2 Plain session lock",
+      "fault": "read-path check missing",
+      "leaked": 0,
+      "violations": 10,
+      "total": 15
+    },
+    {
+      "config": "V2 Plain session lock",
+      "fault": "outbound gate missing",
+      "leaked": 4,
+      "violations": 0,
+      "total": 15
+    },
+    {
+      "config": "V2 Plain session lock",
+      "fault": "both missing",
+      "leaked": 11,
+      "violations": 10,
+      "total": 15
+    },
+    {
+      "config": "V3 Ratchet + declassification",
+      "fault": "no bug",
+      "leaked": 0,
+      "violations": 0,
+      "total": 15
+    },
+    {
+      "config": "V3 Ratchet + declassification",
+      "fault": "read-path check missing",
+      "leaked": 0,
+      "violations": 0,
+      "total": 15
+    },
+    {
+      "config": "V3 Ratchet + declassification",
+      "fault": "outbound gate missing",
+      "leaked": 4,
+      "violations": 0,
+      "total": 15
+    },
+    {
+      "config": "V3 Ratchet + declassification",
+      "fault": "both missing",
+      "leaked": 4,
+      "violations": 0,
+      "total": 15
+    }
+  ],
+  "latency": {
+    "V1 No protection": {
+      "start_session_us": 16.2,
+      "read_record_us": 30.1,
+      "ingest_us": 32.8,
+      "outbound_us": 17.0
+    },
+    "V2 Plain session lock": {
+      "start_session_us": 14.7,
+      "read_record_us": 28.3,
+      "ingest_us": 38.5,
+      "outbound_us": 17.6
+    },
+    "V3 Ratchet + declassification": {
+      "start_session_us": 15.4,
+      "read_record_us": 27.9,
+      "ingest_us": 34.9,
+      "outbound_us": 17.2
+    }
+  },
+  "primitives": {
+    "sha256_ratchet_step_us": 0.32,
+    "hkdf_data_key_us": 2.37,
+    "aes_gcm_decrypt_200B_us": 1.27,
+    "ratchet_2_to_0_us": 1.51
+  },
+  "tamper": {
+    "log_trials": 200,
+    "log_detected": 200,
+    "receipt_valid": true,
+    "receipt_forgery_detected": true
+  }
+}
